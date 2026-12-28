@@ -15,7 +15,8 @@ I focus on keeping **Linux & Windows** environments reliable, secure, and observ
 | **Monitoring & Observability** | Prometheus, Grafana, Alertmanager, Node Exporter, cAdvisor, SQLite WAL, Telegram alerting |
 | **Infrastructure & Security** | Ansible, Bash, Docker / Compose, SSH hardening, UFW, Fail2ban, SSL/TLS inspection, Runbooks / SOPs |
 | **Networking** | TCP/IP, DNS, HTTP/HTTPS, SOCKS5 / UDP relay, DNSBL, firewalls, latency & socket diagnostics (`ss`, `dig`, `curl`) |
-| **Automation & Scripting** | Python (`asyncio`, `aiohttp`, `aiogram 3`, `psutil`, `curl_cffi`), Git, automated testing, AI-assisted workflows |
+| **Automation & Scripting** | Python (`asyncio`, `aiohttp`, `aiogram 3`, `psutil`, `curl_cffi`), reading/debugging C++, Git, GitHub Actions CI, AI Skills & agent workflows |
+| **E-Commerce & Business Ops** | Building & launching online stores, digital marketing, business software administration, e-commerce automation |
 
 ---
 
